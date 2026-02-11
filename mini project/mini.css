@@ -1,0 +1,318 @@
+.page1 {    
+  background-image: url("welcome page.png");
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    height:100vh;
+}
+.welcome_card {
+    background-color: rgba(253, 182, 255, 0.8); 
+    color: #2035a4;
+    width:32vw;
+    height:40vh;
+    padding: 30px;
+    border: 2px solid blanchedalmond;
+    border-radius:15px;
+   position: absolute;
+   top:30%;
+   left: 29%;
+}
+.para{
+  color: #31629b;
+  font-weight: bold;
+  font-style: normal;
+  font-size: large;
+  font-family: 'Times New Roman', Times, serif;
+  line-height:25px;
+}
+.start{
+  background-color:rgb(244, 244, 209);
+  color: #31629b;
+  position:absolute;
+  bottom:0;
+  right:0;
+  margin-bottom:5px;
+  margin-right: 5px;
+  padding:10px 20px;
+  border:2px solid rgba(253, 182, 255, 0.8);
+  border-radius:10px;
+}
+.start:hover{
+  background-color: #31629b;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.fp1{
+  position: absolute;
+  text-align: center;
+  bottom: 10px;
+  left: 39%;
+}
+.page2{
+  background-image:url("p2.png");
+  background-size: cover; 
+  background-position: center;    
+  background-repeat: no-repeat;
+  height:200vh;
+}
+.row1{
+  padding:10px;
+  box-sizing: border-box;
+}
+.product1{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  position:absolute;
+  top:5%;
+  right:5%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.product2{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:30%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:50px;
+  margin-top:5px;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.product3{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:55%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:50px;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.product4{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:80%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+   padding-left:6px ; 
+   box-sizing: border-box;
+}
+img{
+  width:100%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-right:20px;
+  margin-top:2px;
+}
+.img2{
+  width:100%;
+  height:50%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-right:20px;
+  margin-top:2px;
+}
+.img3{
+  width:86%;
+  height:50%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:10px;
+  margin-top:2px;
+}         
+.img4{
+  width:86%;
+  height:50%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:5px;
+  margin-top:2px;
+}
+.img6{
+  width:90%;
+  height:50%;
+  margin-left:10px;
+}
+h4{
+  color: #f81e5e;
+  font-family: 'Times New Roman', Times, serif; 
+  text-decoration: underline;
+}
+h2{
+  color: #1c36b3;
+  font-family: 'Times New Roman', Times, serif; 
+}
+.product5{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:55%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:50px;
+  margin-top:40%;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.product6{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:80%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:200px;
+  margin-top:40%;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.product7{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:5%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:30px;
+  margin-top:40%;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.product8{
+  display: inline-block;
+  background-color: rgb(255, 255, 255, 0.8);
+  width:15vw;
+  height:78%;
+  position:absolute;
+  top:5%;
+  right:30%;
+  border:2px solid blanchedalmond;
+  border-radius:20px;
+  margin-left:40px;
+  margin-top:40%;
+  padding-left:6px ;
+  padding-right:10px;
+  box-sizing: border-box;
+}
+.order{
+  background-color: rgb(244, 244, 209);
+  color: #31629b;
+  position:fixed;
+  bottom:0;
+  right:0;
+  margin-bottom:5px;
+  margin-right: 5px;
+  padding:10px 20px;
+  border:2px solid rgba(253, 182, 255, 0.8);
+  border-radius:10px;
+}
+.order:hover{
+  background-color: #31629b;
+  color: white;
+  border:2px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.page3{
+  background-image:url("page3.png");
+  background-size: cover; 
+  background-position: center;    
+  background-repeat: no-repeat;
+  height:100vh;
+}
+form{
+  position:absolute;
+  top:25%;
+  left:35%;
+}
+fieldset{
+  border:2px solid blanchedalmond;
+  border-radius:15px;
+  width:30vw;
+  height:40vh;
+  background-color: rgba(253, 182, 255,0.8); 
+  padding:20px;
+  opacity:100%;
+}
+label{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: large;
+  color: #2035a4;
+  font-weight: bold;
+}
+.place{
+  color: #31629b;
+}
+#order2{
+  background-color: rgb(244, 244, 209);
+  color: #31629b;
+  position:absolute;
+  bottom:10px;
+  right:40%;
+  padding:10px 20px;
+  border:2px solid rgba(253, 182, 255, 0.8);
+  border-radius:10px;
+}
+#order2:hover{
+  background-color: #31629b;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+@media (max-weidth:768) {
+  .welcome_card {
+    width:80vw;
+    height:100vh;
+    top:20%;
+    left:10%;
+  }
+  .start{
+    bottom:10px;
+    right:10px;
+  }
+  .page2{
+    height:300vh;
+  }
+  .product1, .product2, .product3, .product4, .product5, .product6, .product7, .product8{
+    width:80vw;
+    height:30vh;
+    position:relative;
+    top:0;
+    right:0;
+    margin-left:10px;
+    margin-top:10px;
+  } 
+  
+}
